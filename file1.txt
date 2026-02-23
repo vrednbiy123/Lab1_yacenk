@@ -1,2 +1,2 @@
 Some text
-Privet
+PrivetNew line
